@@ -3,7 +3,7 @@
 > **작업 전에 `docs/PROGRESS.md`를 먼저 읽어라.** 지금 어디까지 됐고 다음에 뭘 해야 하는지가
 > 거기 있다. 이 파일은 규칙과 구조만 설명한다.
 >
-> 교육 자료 공통 규칙은 **`Desktop\Claude\CLAUDE.md`**, 화면·배포·커밋 전 규칙은 **`Desktop\Claude\웹앱_규칙.md`**.
+> 교육 자료 공통 규칙은 **`Desktop\Claude\CLAUDE.md`**, 화면·배포·커밋 전 규칙은 **`Desktop\Claude\규칙\웹앱_규칙.md`**.
 > 여기에는 **이 프로젝트에만 해당하는 것**만 적는다.
 
 ## 프로젝트가 무엇인가
@@ -176,7 +176,7 @@ npm run build        # GitHub Pages용 빌드
 명시적으로 위임했다(공유 백엔드에 즉시 영향을 준다는 점을 설명하고 받은 승인).
 
 > ⚠️ **여기는 일부러 claude-in-chrome을 쓴다.** 브라우저 기본 도구는 `agent-browser`지만
-> (`Desktop\Claude\브라우저_자동화.md`), agent-browser는 **별도 Chrome이라 구글 로그인 세션이 없다.**
+> (`Desktop\Claude\운영\브라우저_자동화.md`), agent-browser는 **별도 Chrome이라 구글 로그인 세션이 없다.**
 > Apps Script 에디터는 로그인이 전제라 **이 절차만은 예외**다. agent-browser로 시도하지 마라
 > (`--auto-connect`로 사용자 Chrome에 붙는 길도 원격으로는 막혀 있다 — 같은 문서).
 
